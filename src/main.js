@@ -1,6 +1,7 @@
 import 'bootstrap';
 import MenuSpy from 'menuspy/dist/menuspy.js';
-import 'simplycountdown.js/dist/simplyCountdown.min.js';
+import simplyCountdown from 'simplycountdown.js';
+import '../node_modules/simplycountdown.js/dist/themes/default.css';
 import '../scss/style.scss';
 
 const lavalampElm = document.querySelector('.lavalamp');
@@ -28,11 +29,9 @@ if (elm) {
 
 const d = new Date(2024, 6, 22, 12, 0);
 
-if (typeof simplyCountdown === 'function') {
-  simplyCountdown('.simply-countdown-one', {
-    year: d.getFullYear(),
-    month: d.getMonth(),
-    day: d.getDate(),
-    hours: d.getHours(),
-  });
-}
+simplyCountdown('.simply-countdown-one', {
+  year: d.getFullYear(),
+  month: d.getMonth(),
+  day: d.getDate(),
+  hours: d.getHours(),
+});

@@ -19,7 +19,6 @@ ul, li {
   display: inline-block;
   vertical-align: top;
   zoom: 1;
-  *display: inline;
   margin: 0 5px;
 }
 
@@ -123,7 +122,6 @@ ul, li {
   display: inline-block;
   vertical-align: top;
   zoom: 1;
-  *display: inline;
 }
 
 .lavalamp-menu li {
@@ -168,7 +166,6 @@ section:after {
   display: inline-block;
   vertical-align: middle;
   zoom: 1;
-  *display: inline;
   width: 0;
   height: 100%;
 }

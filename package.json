@@ -13,7 +13,7 @@
     "simplycountdown.js": "^3.0.1"
   },
   "devDependencies": {
-    "sass": "^2.2.0",
+    "sass": "^1.109.0",
     "vite": "^8.4.4"
   }
 }
